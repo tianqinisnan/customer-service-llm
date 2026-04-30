@@ -1,0 +1,13 @@
+node_modules/
+# 本地模拟用户库（含密码摘要，勿提交）
+data/user/*.json
+data/history/*.json
+# RAG 向量索引（运行 `npm run rag:index` 生成）
+data/knowledge/.index/
+dist/
+web/dist/
+.DS_Store
+.env.local
+.env
+*.log
+npm-debug.log*

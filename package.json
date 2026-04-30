@@ -1,0 +1,17 @@
+{
+  "name": "customer-service-llm",
+  "private": true,
+  "workspaces": [
+    "web",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,web -c blue,green \"npm run dev -w server\" \"npm run dev -w web\"",
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "rag:index": "npm run rag:index -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
